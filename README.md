@@ -277,16 +277,6 @@ Only publish numerical performance claims after testing them with a documented e
 
 ---
 
-## 🤝 Contributing
-
-Contributions, suggestions, and bug reports are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes.
-4. Test your implementation.
-5. Submit a pull request describing the changes.
-
 ---
 
 
